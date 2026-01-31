@@ -1,0 +1,397 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+
+}
+
+.main {
+    background-image: url(assets/images/main_bg.jpg);
+    height: 90vh;
+    position: relative;
+    background-position: center center;
+    background-size: max(1200px, 100vw);
+}
+
+.main .box {
+    height: 90vh;
+    width: 100%;
+    background-color: black;
+    opacity: 0.75;
+    position: absolute;
+    top: 0;
+}
+
+nav {
+    display: flex;
+    max-width: 80vw;
+    margin: auto;
+    align-items: center;
+    justify-content: space-between;
+    height: 88px;
+}
+
+nav img {
+    width: 148px;
+    position: relative;
+    z-index: 10;
+
+
+}
+
+
+nav button {
+    position: relative;
+    z-index: 10;
+    cursor: pointer;
+
+}
+
+.lang {
+    position: relative;
+    z-index: 10;
+    height: 32px;
+    width: 124px;
+    border: 4px;
+    border-color: #5e5e5e;
+    background-color: transparent;
+    color: white;
+    border-radius: 4px;
+    font-size: 16px;
+
+}
+
+.signin {
+    color: white;
+    background-color: #e50914;
+    height: 32px;
+    width: 77px;
+    border: transparent;
+    border-radius: 4px;
+}
+
+.hero {
+    height: 311px;
+    width: 588px;
+    z-index: 10;
+    display: flex;
+    position: absolute;
+    left: auto;
+    top: 305px;
+    left: 610px;
+    color: white;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-family: 'Poppins', sans-serif;
+    gap: 20px;
+}
+
+.hero :first-child {
+
+    font-family: "Work Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+    font-size: 54px;
+    text-align: center;
+
+}
+
+.hero> :nth-child(2) {
+    font-weight: bold;
+}
+
+.hero> :nth-child(3) {
+    font-weight: 100;
+    font-size: 16px;
+}
+
+.inp {
+    display: flex;
+    gap: 10px;
+}
+
+.mail {
+    width: 368.483px;
+    height: 56px;
+    background-color: transparent;
+    border-color: #5f5f5f;
+    border-width: 2px;
+    border-radius: 4px;
+    padding: 10px;
+}
+
+.start {
+    height: 56px;
+    width: 212px;
+    background-color: #e50914;
+    color: white;
+    border-width: 2px;
+    border-radius: 4px;
+    border-color: #e50914;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.start:hover {
+    background-color: #b1060f;
+    border-color: #b1060f;
+}
+
+input::placeholder {
+    color: #b2b0b0;
+    font-size: 16px;
+    text-align: left;
+    font-weight: 500;
+}
+
+.separation {
+    height: 4px;
+    background-color: #e30b18;
+    z-index: 10;
+}
+
+.first {
+    width: 1503px;
+    height: 316px;
+    gap: 20px;
+}
+
+.trending {
+    color: white;
+    padding: 0 9.25rem;
+    font-family: "Work Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 25px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.movies {
+    width: 1503px;
+    height: 263px;
+    display: inline-flex;
+    margin: 0 9.25rem;
+    gap: 40px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+    scroll-behavior: smooth;
+}
+
+.movies img:hover {
+    transform: scale(1.1);
+}
+
+.first img {
+    height: 263px;
+    width: 189px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.second {
+    color: white;
+}
+
+.boxes {
+    display: flex;
+    margin: 0 9.25rem;
+
+}
+
+.reasons {
+    color: white;
+    padding: 0 9.25rem;
+    font-family: "Work Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 25px;
+    margin-top: 64px;
+    margin-bottom: 20px;
+}
+
+.boxes>div {
+    color: white;
+    height: 270px;
+    width: 364px;
+    background-image: linear-gradient(to bottom right, #192145, #210e17);
+    border-radius: 22px;
+    margin: 0 12px;
+}
+
+.text {
+    width: 332px;
+    height: 119px;
+    margin: 24px 16px 128px 16px;
+    font-family: "Work Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.text1 {
+
+    font-size: 26px;
+    height: 33px;
+    width: 332px;
+    font-weight: 600;
+}
+
+.text2 {
+    width: 332px;
+    height: 54px;
+    font-size: 16px;
+    color: #afadb6;
+    padding-top: 16px;
+    font-weight: 100;
+}
+
+.box2 .text1 {
+    height: 64px;
+    font-size: 24px;
+}
+
+.third {
+    width: 1503px;
+    height: 616px;
+    gap: 20px;
+    color: white;
+    margin: 0 9.25rem;
+}
+
+.FAQ {
+    color: white;
+    font-family: "Work Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 25px;
+    margin-top: 64px;
+    margin-bottom: 20px;
+}
+
+.ques div {
+    height: 84px;
+    width: 1503px;
+    padding: 1.5rem;
+    background-color: #2d2d2d;
+    border-color: white;
+    border-width: 2px;
+    margin: 8px 0;
+    font-size: 24px;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    cursor: pointer;
+}
+
+.ques div:hover {
+    background-color: #413e3e;
+}
+
+.fourth {
+    width: 1503px;
+    height: 96px;
+    margin-top: 64px;
+    color: white;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.ready {
+    font-weight: 100;
+    font-size: 16px;
+    margin: 0 auto;
+    width: 783px;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+.fourth .inp {
+    margin: 0 auto;
+    width: 783px;
+    margin-top: 16px;
+    margin-bottom: 20px;
+}
+
+.fourth .mail {
+    width: 561px;
+}
+
+.fifth {
+    height: 477px;
+    width: 1503px;
+    font-family: 'Poppins', sans-serif;
+    color: #b3b3b3;
+    margin: 0 auto;
+    margin-bottom: 96px;
+
+}
+
+.contact {
+    height: 22px;
+    width: 268.8px;
+    margin-top: 28px;
+    font-size: 16px;
+    font-size: 16px;
+}
+
+.contact a{
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.footer-links {
+    height: 142px;
+    width: 1384.7px;
+    margin-top: 36px;
+    font-size: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 200px;
+    flex-wrap: wrap;
+    text-decoration: underline;
+    text-align: left;
+
+}
+.footer-links ul{
+  list-style: none;
+  display: flex;
+  flex-direction: column; 
+  cursor: pointer;
+}
+
+.fifth .lang {
+    margin-top: 36px;
+}
+
+.NI {
+    height: 19px;
+    width: 76.5px;
+    font-size: 13px;
+    margin-top: 36px;
+
+}
+
+.extra {
+    width: 1503px;
+    height: 70px;
+    margin-top: 36px;
+    font-size: 16px;
+}
+.extra a{
+    text-decoration: underline;
+    color: #448ef4;
+    cursor: pointer;
+}
